@@ -1,0 +1,18 @@
+# Cài đặt riêng của từng máy
+.claude/settings.local.json
+
+# Thư viện cài bằng npm (nếu sau này có)
+node_modules/
+
+# Tệp hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Tài liệu và công cụ BMAD chỉ giữ trên máy, không đưa lên git
+_bmad/
+_bmad-output/
+docs/
+.claude/
+CLAUDE.md
+skills-lock.json
+.mcp.json
